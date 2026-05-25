@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "workspace": {
+    "name": "umbralcowork-hub",
+    "createdAt": 0,
+    "preset": "starter"
+  },
+  "authorizedRoots": []
+}
